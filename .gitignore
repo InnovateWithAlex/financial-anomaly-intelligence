@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+research_run*/
+*.joblib
+.venv*/
+*.zip
+*.bundle
+*.pkl
+*.pickle
+.env
+.env.*
+*_truth.csv
+*_scores.csv

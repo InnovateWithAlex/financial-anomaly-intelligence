@@ -1,0 +1,13 @@
+transaction_id,posting_date,supplier,category,cost_centre,invoice_reference,amount_eur,prior_count,prior_median_abs_eur,available_context
+TX001,2026-04-01,Atlas Equipment,Equipment,Operations,AE-401,48000.00,18,45000.00,Planned equipment purchase
+TX002,2026-04-02,Paperline Office,Office supplies,Administration,PO-402,4950.00,35,550.00,No supporting explanation yet
+TX003,2026-04-03,Swift Courier,Delivery,Logistics,SC-177,125.00,42,120.00,Standard delivery charge
+TX004,2026-04-04,Swift Courier,Delivery,Logistics,SC-177,125.00,43,120.00,Same invoice reference as earlier entry
+TX005,2026-04-05,Harbour Insurance,Insurance,Administration,HI-2026,85000.00,2,82000.00,Annual renewal supported by contract
+TX006,2026-04-06,Atlas Equipment,Equipment,Operations,AE-C06,-1200.00,19,45000.00,Supplier credit note for returned parts
+TX007,2026-04-07,Paperline Office,Office supplies,Administration,PO-407,650.00,36,550.00,Routine consumables
+TX008,2026-04-08,Newbridge Tools,Maintenance,Engineering,NT-001,980.00,0,,First purchase from supplier
+TX009,2026-04-09,Swift Courier,Professional fees,Engineering,SC-409,130.00,44,120.00,No supporting explanation yet
+TX010,2026-04-10,Oak Utilities,Utilities,Operations,OU-410,7200.00,24,7100.00,Monthly utility charge
+TX011,2026-04-11,Harbour Repairs,Maintenance,Operations,HR-411,1800.00,10,1700.00,Weekend emergency repair with work order
+TX012,2026-04-12,Paperline Office,Office supplies,Administration,PO-C12,-100.00,37,550.00,Documented supplier credit

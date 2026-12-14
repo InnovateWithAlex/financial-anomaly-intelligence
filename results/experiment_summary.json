@@ -1,0 +1,647 @@
+{
+  "budget_percent": 5,
+  "fixed_cutoff_final": {
+    "anomalies": 72,
+    "anomaly_absolute_cents": 24584684,
+    "average_precision": 0.250022998735568,
+    "detected_anomaly_absolute_cents": 7081971,
+    "families": {
+      "amount": {
+        "detected": 3,
+        "total": 12
+      },
+      "context": {
+        "detected": 1,
+        "total": 12
+      },
+      "duplicate": {
+        "detected": 12,
+        "total": 12
+      },
+      "frequency": {
+        "detected": 0,
+        "total": 12
+      },
+      "multivariate": {
+        "detected": 2,
+        "total": 12
+      },
+      "timing": {
+        "detected": 1,
+        "total": 12
+      }
+    },
+    "flagged": 126,
+    "flagged_absolute_cents": 81080933,
+    "flagged_signed_cents": 45581957,
+    "fp": 107,
+    "legitimate_unusual_flagged": 19,
+    "legitimate_unusual_total": 87,
+    "missed": 53,
+    "precision": 0.15079365079365079,
+    "recall": 0.2638888888888889,
+    "rows": 2400,
+    "tp": 19,
+    "value_weighted_recall": 0.2880643493322916
+  },
+  "model_settings": {
+    "contamination": "auto",
+    "features": [
+      "log_absolute_amount",
+      "credit",
+      "weekend",
+      "month_end",
+      "posting_delay",
+      "log_prior_supplier_count",
+      "new_supplier",
+      "log_amount_ratio",
+      "robust_amount_deviation",
+      "category_surprise",
+      "centre_surprise",
+      "recent_frequency_ratio",
+      "duplicate_reference"
+    ],
+    "history": "prior observed transactions incl. validation; no truth",
+    "if_estimators": 150,
+    "if_max_samples": 256,
+    "if_seed": 60401,
+    "lof_neighbors": 35,
+    "lof_novelty": true,
+    "scaler": "RobustScaler train only"
+  },
+  "reference_versions": {
+    "joblib": "1.6.0",
+    "numpy": "2.4.6",
+    "python": "3.11.9",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.17.1",
+    "threadpoolctl": "3.8.0"
+  },
+  "scope": "Historical synthetic research aggregates; not actual losses or fraud. No transaction-level records.",
+  "seed": 60401,
+  "selected_candidate": "rules_plus_if",
+  "split_counts": {
+    "test": {
+      "absolute_cents": 1037721437,
+      "credits": 128,
+      "rows": 2400,
+      "signed_cents": 977080153
+    },
+    "train": {
+      "absolute_cents": 3459392460,
+      "credits": 363,
+      "rows": 7200,
+      "signed_cents": 3276467706
+    },
+    "validation": {
+      "absolute_cents": 1034238918,
+      "credits": 141,
+      "rows": 2400,
+      "signed_cents": 971772640
+    }
+  },
+  "test_injected_count": 72,
+  "training_injected_count_design": 216,
+  "validation_cutoff": 0.543157029960965,
+  "validation_injected_count": 72,
+  "validation_prevalence_stress": {
+    "0.01": {
+      "actual_prevalence": 0.01020408163265306,
+      "metrics": {
+        "isolation_forest": {
+          "anomalies": 24,
+          "anomaly_absolute_cents": 7620309,
+          "average_precision": 0.0397701548253182,
+          "detected_anomaly_absolute_cents": 2100637,
+          "families": {
+            "amount": {
+              "detected": 1,
+              "total": 5
+            },
+            "context": {
+              "detected": 1,
+              "total": 5
+            },
+            "duplicate": {
+              "detected": 2,
+              "total": 4
+            },
+            "frequency": {
+              "detected": 0,
+              "total": 3
+            },
+            "multivariate": {
+              "detected": 0,
+              "total": 5
+            },
+            "timing": {
+              "detected": 0,
+              "total": 2
+            }
+          },
+          "flagged": 118,
+          "flagged_absolute_cents": 91463827,
+          "flagged_signed_cents": 49564295,
+          "fp": 114,
+          "legitimate_unusual_flagged": 14,
+          "legitimate_unusual_total": 75,
+          "missed": 20,
+          "precision": 0.03389830508474576,
+          "recall": 0.16666666666666666,
+          "rows": 2352,
+          "tp": 4,
+          "value_weighted_recall": 0.27566296852266753
+        },
+        "lof": {
+          "anomalies": 24,
+          "anomaly_absolute_cents": 7620309,
+          "average_precision": 0.03861286799260043,
+          "detected_anomaly_absolute_cents": 1829549,
+          "families": {
+            "amount": {
+              "detected": 1,
+              "total": 5
+            },
+            "context": {
+              "detected": 1,
+              "total": 5
+            },
+            "duplicate": {
+              "detected": 2,
+              "total": 4
+            },
+            "frequency": {
+              "detected": 0,
+              "total": 3
+            },
+            "multivariate": {
+              "detected": 1,
+              "total": 5
+            },
+            "timing": {
+              "detected": 1,
+              "total": 2
+            }
+          },
+          "flagged": 118,
+          "flagged_absolute_cents": 57439115,
+          "flagged_signed_cents": 36440499,
+          "fp": 112,
+          "legitimate_unusual_flagged": 13,
+          "legitimate_unusual_total": 75,
+          "missed": 18,
+          "precision": 0.05084745762711865,
+          "recall": 0.25,
+          "rows": 2352,
+          "tp": 6,
+          "value_weighted_recall": 0.24008855808865492
+        },
+        "materiality": {
+          "anomalies": 24,
+          "anomaly_absolute_cents": 7620309,
+          "average_precision": 0.010833929243107908,
+          "detected_anomaly_absolute_cents": 0,
+          "families": {
+            "amount": {
+              "detected": 0,
+              "total": 5
+            },
+            "context": {
+              "detected": 0,
+              "total": 5
+            },
+            "duplicate": {
+              "detected": 0,
+              "total": 4
+            },
+            "frequency": {
+              "detected": 0,
+              "total": 3
+            },
+            "multivariate": {
+              "detected": 0,
+              "total": 5
+            },
+            "timing": {
+              "detected": 0,
+              "total": 2
+            }
+          },
+          "flagged": 118,
+          "flagged_absolute_cents": 383406823,
+          "flagged_signed_cents": 363443367,
+          "fp": 118,
+          "legitimate_unusual_flagged": 14,
+          "legitimate_unusual_total": 75,
+          "missed": 24,
+          "precision": 0.0,
+          "recall": 0.0,
+          "rows": 2352,
+          "tp": 0,
+          "value_weighted_recall": 0.0
+        },
+        "robust": {
+          "anomalies": 24,
+          "anomaly_absolute_cents": 7620309,
+          "average_precision": 0.026705931331606477,
+          "detected_anomaly_absolute_cents": 1544177,
+          "families": {
+            "amount": {
+              "detected": 2,
+              "total": 5
+            },
+            "context": {
+              "detected": 0,
+              "total": 5
+            },
+            "duplicate": {
+              "detected": 1,
+              "total": 4
+            },
+            "frequency": {
+              "detected": 0,
+              "total": 3
+            },
+            "multivariate": {
+              "detected": 0,
+              "total": 5
+            },
+            "timing": {
+              "detected": 0,
+              "total": 2
+            }
+          },
+          "flagged": 118,
+          "flagged_absolute_cents": 158522822,
+          "flagged_signed_cents": 122096378,
+          "fp": 115,
+          "legitimate_unusual_flagged": 53,
+          "legitimate_unusual_total": 75,
+          "missed": 21,
+          "precision": 0.025423728813559324,
+          "recall": 0.125,
+          "rows": 2352,
+          "tp": 3,
+          "value_weighted_recall": 0.202639682983984
+        },
+        "rules": {
+          "anomalies": 24,
+          "anomaly_absolute_cents": 7620309,
+          "average_precision": 0.1830941577678878,
+          "detected_anomaly_absolute_cents": 3702950,
+          "families": {
+            "amount": {
+              "detected": 2,
+              "total": 5
+            },
+            "context": {
+              "detected": 1,
+              "total": 5
+            },
+            "duplicate": {
+              "detected": 4,
+              "total": 4
+            },
+            "frequency": {
+              "detected": 0,
+              "total": 3
+            },
+            "multivariate": {
+              "detected": 0,
+              "total": 5
+            },
+            "timing": {
+              "detected": 0,
+              "total": 2
+            }
+          },
+          "flagged": 118,
+          "flagged_absolute_cents": 96257577,
+          "flagged_signed_cents": 86490247,
+          "fp": 111,
+          "legitimate_unusual_flagged": 14,
+          "legitimate_unusual_total": 75,
+          "missed": 17,
+          "precision": 0.059322033898305086,
+          "recall": 0.2916666666666667,
+          "rows": 2352,
+          "tp": 7,
+          "value_weighted_recall": 0.485931738463624
+        },
+        "rules_plus_if": {
+          "anomalies": 24,
+          "anomaly_absolute_cents": 7620309,
+          "average_precision": 0.21439417911062925,
+          "detected_anomaly_absolute_cents": 3457507,
+          "families": {
+            "amount": {
+              "detected": 1,
+              "total": 5
+            },
+            "context": {
+              "detected": 1,
+              "total": 5
+            },
+            "duplicate": {
+              "detected": 4,
+              "total": 4
+            },
+            "frequency": {
+              "detected": 0,
+              "total": 3
+            },
+            "multivariate": {
+              "detected": 0,
+              "total": 5
+            },
+            "timing": {
+              "detected": 0,
+              "total": 2
+            }
+          },
+          "flagged": 118,
+          "flagged_absolute_cents": 92641434,
+          "flagged_signed_cents": 50762484,
+          "fp": 112,
+          "legitimate_unusual_flagged": 14,
+          "legitimate_unusual_total": 75,
+          "missed": 18,
+          "precision": 0.05084745762711865,
+          "recall": 0.25,
+          "rows": 2352,
+          "tp": 6,
+          "value_weighted_recall": 0.4537226771250352
+        }
+      }
+    },
+    "0.06": {
+      "actual_prevalence": 0.06,
+      "metrics": {
+        "isolation_forest": {
+          "anomalies": 72,
+          "anomaly_absolute_cents": 30552278,
+          "average_precision": 0.15146301770804965,
+          "detected_anomaly_absolute_cents": 1740324,
+          "families": {
+            "amount": {
+              "detected": 3,
+              "total": 12
+            },
+            "context": {
+              "detected": 1,
+              "total": 12
+            },
+            "duplicate": {
+              "detected": 2,
+              "total": 12
+            },
+            "frequency": {
+              "detected": 0,
+              "total": 12
+            },
+            "multivariate": {
+              "detected": 2,
+              "total": 12
+            },
+            "timing": {
+              "detected": 4,
+              "total": 12
+            }
+          },
+          "flagged": 60,
+          "flagged_absolute_cents": 25565119,
+          "flagged_signed_cents": 6993735,
+          "fp": 48,
+          "legitimate_unusual_flagged": 7,
+          "legitimate_unusual_total": 41,
+          "missed": 60,
+          "precision": 0.2,
+          "recall": 0.16666666666666666,
+          "rows": 1200,
+          "tp": 12,
+          "value_weighted_recall": 0.05696216825468792
+        },
+        "lof": {
+          "anomalies": 72,
+          "anomaly_absolute_cents": 30552278,
+          "average_precision": 0.2237151553698385,
+          "detected_anomaly_absolute_cents": 3379925,
+          "families": {
+            "amount": {
+              "detected": 3,
+              "total": 12
+            },
+            "context": {
+              "detected": 1,
+              "total": 12
+            },
+            "duplicate": {
+              "detected": 5,
+              "total": 12
+            },
+            "frequency": {
+              "detected": 0,
+              "total": 12
+            },
+            "multivariate": {
+              "detected": 0,
+              "total": 12
+            },
+            "timing": {
+              "detected": 8,
+              "total": 12
+            }
+          },
+          "flagged": 60,
+          "flagged_absolute_cents": 24978104,
+          "flagged_signed_cents": 11633916,
+          "fp": 43,
+          "legitimate_unusual_flagged": 8,
+          "legitimate_unusual_total": 41,
+          "missed": 55,
+          "precision": 0.2833333333333333,
+          "recall": 0.2361111111111111,
+          "rows": 1200,
+          "tp": 17,
+          "value_weighted_recall": 0.11062759379186063
+        },
+        "materiality": {
+          "anomalies": 72,
+          "anomaly_absolute_cents": 30552278,
+          "average_precision": 0.06737353110330309,
+          "detected_anomaly_absolute_cents": 11052950,
+          "families": {
+            "amount": {
+              "detected": 2,
+              "total": 12
+            },
+            "context": {
+              "detected": 0,
+              "total": 12
+            },
+            "duplicate": {
+              "detected": 1,
+              "total": 12
+            },
+            "frequency": {
+              "detected": 1,
+              "total": 12
+            },
+            "multivariate": {
+              "detected": 0,
+              "total": 12
+            },
+            "timing": {
+              "detected": 0,
+              "total": 12
+            }
+          },
+          "flagged": 60,
+          "flagged_absolute_cents": 197809058,
+          "flagged_signed_cents": 190159724,
+          "fp": 56,
+          "legitimate_unusual_flagged": 7,
+          "legitimate_unusual_total": 41,
+          "missed": 68,
+          "precision": 0.06666666666666667,
+          "recall": 0.05555555555555555,
+          "rows": 1200,
+          "tp": 4,
+          "value_weighted_recall": 0.3617717146983279
+        },
+        "robust": {
+          "anomalies": 72,
+          "anomaly_absolute_cents": 30552278,
+          "average_precision": 0.12494224021402985,
+          "detected_anomaly_absolute_cents": 9324116,
+          "families": {
+            "amount": {
+              "detected": 7,
+              "total": 12
+            },
+            "context": {
+              "detected": 0,
+              "total": 12
+            },
+            "duplicate": {
+              "detected": 1,
+              "total": 12
+            },
+            "frequency": {
+              "detected": 0,
+              "total": 12
+            },
+            "multivariate": {
+              "detected": 2,
+              "total": 12
+            },
+            "timing": {
+              "detected": 2,
+              "total": 12
+            }
+          },
+          "flagged": 60,
+          "flagged_absolute_cents": 82102460,
+          "flagged_signed_cents": 67506966,
+          "fp": 48,
+          "legitimate_unusual_flagged": 26,
+          "legitimate_unusual_total": 41,
+          "missed": 60,
+          "precision": 0.2,
+          "recall": 0.16666666666666666,
+          "rows": 1200,
+          "tp": 12,
+          "value_weighted_recall": 0.3051856231473149
+        },
+        "rules": {
+          "anomalies": 72,
+          "anomaly_absolute_cents": 30552278,
+          "average_precision": 0.32303248750480584,
+          "detected_anomaly_absolute_cents": 8785752,
+          "families": {
+            "amount": {
+              "detected": 3,
+              "total": 12
+            },
+            "context": {
+              "detected": 1,
+              "total": 12
+            },
+            "duplicate": {
+              "detected": 12,
+              "total": 12
+            },
+            "frequency": {
+              "detected": 0,
+              "total": 12
+            },
+            "multivariate": {
+              "detected": 3,
+              "total": 12
+            },
+            "timing": {
+              "detected": 3,
+              "total": 12
+            }
+          },
+          "flagged": 60,
+          "flagged_absolute_cents": 39478250,
+          "flagged_signed_cents": 35828242,
+          "fp": 38,
+          "legitimate_unusual_flagged": 7,
+          "legitimate_unusual_total": 41,
+          "missed": 50,
+          "precision": 0.36666666666666664,
+          "recall": 0.3055555555555556,
+          "rows": 1200,
+          "tp": 22,
+          "value_weighted_recall": 0.28756454756008704
+        },
+        "rules_plus_if": {
+          "anomalies": 72,
+          "anomaly_absolute_cents": 30552278,
+          "average_precision": 0.3297343568850623,
+          "detected_anomaly_absolute_cents": 8015851,
+          "families": {
+            "amount": {
+              "detected": 3,
+              "total": 12
+            },
+            "context": {
+              "detected": 1,
+              "total": 12
+            },
+            "duplicate": {
+              "detected": 12,
+              "total": 12
+            },
+            "frequency": {
+              "detected": 0,
+              "total": 12
+            },
+            "multivariate": {
+              "detected": 2,
+              "total": 12
+            },
+            "timing": {
+              "detected": 3,
+              "total": 12
+            }
+          },
+          "flagged": 60,
+          "flagged_absolute_cents": 29643268,
+          "flagged_signed_cents": 11855902,
+          "fp": 39,
+          "legitimate_unusual_flagged": 6,
+          "legitimate_unusual_total": 41,
+          "missed": 51,
+          "precision": 0.35,
+          "recall": 0.2916666666666667,
+          "rows": 1200,
+          "tp": 21,
+          "value_weighted_recall": 0.2623650845282306
+        }
+      }
+    }
+  }
+}
